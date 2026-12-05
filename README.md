@@ -8,7 +8,7 @@ I use a zip server from BSL that I modified which was made by [lk](https://githu
 
 2: Open terminal on your computer and go to server directory.
 
-3: Install .NET 8 and type and use programs like visual studio
+3: Install .NET 8 and use programs like visual studio
 
 4: Follow client instructions
 
