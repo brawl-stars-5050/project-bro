@@ -4,7 +4,7 @@ I use a zip server from BSL that I modified which was made by [lk](https://githu
 
 
 ### Server ###
-1: Download the server and extract it: wait
+1: Download the server and extract it: [zip](https://github.com/brawl-stars-5050/project-bro/raw/refs/heads/main/project%20bro.zip)
 
 2: Open terminal on your computer and go to server directory.
 
